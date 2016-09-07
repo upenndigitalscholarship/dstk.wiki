@@ -8,6 +8,8 @@ Mapping Interns
 
 DS Development Interns
 * Blacklight for END
+* LSR Corps Omeka Site
+* Scribe for Diaries
 
 
 
