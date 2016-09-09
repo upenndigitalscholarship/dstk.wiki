@@ -10,6 +10,7 @@ DS Development Interns
 * Blacklight for END
 * LSR Corps Omeka Site
 * Scribe for Diaries
+* Getting Sarah's ETDs in there https://github.com/infogrrl/proquest-to-bepress-ETD-xslt
 
 
 
